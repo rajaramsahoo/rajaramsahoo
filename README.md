@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/sahoorajaram" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:rajaramsahoo1998@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -61,7 +61,7 @@ I'm a **Full-Stack Developer** at **HTSM Technologies Pvt. Ltd.** specializing i
 
 ### 🎨 Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -78,7 +78,7 @@ I'm a **Full-Stack Developer** at **HTSM Technologies Pvt. Ltd.** specializing i
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 ### 🔌 Integrations & Automation
-![OpenAI](https://img.shields.io/badge/OpenAI_APIs-412991?style=for-the-badge&logo=openai&logoColor=white)
+![OpenAI](https://custom-icon-badges.demolab.com/badge/OpenAI_APIs-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n_Workflows-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 ![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge&logo=razorpay&logoColor=3395FF)
@@ -86,14 +86,14 @@ I'm a **Full-Stack Developer** at **HTSM Technologies Pvt. Ltd.** specializing i
 ![FedEx](https://img.shields.io/badge/FedEx_API-4D148C?style=for-the-badge&logo=fedex&logoColor=white)
 
 ### ☁️ Cloud, DevOps & Tools
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![AWS](https://custom-icon-badges.demolab.com/badge/AWS-232F3E?style=for-the-badge&logo=aws&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 ![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VS Code](https://custom-icon-badges.demolab.com/badge/VS_Code-007ACC?style=for-the-badge&logo=vscode&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
@@ -105,8 +105,8 @@ I'm a **Full-Stack Developer** at **HTSM Technologies Pvt. Ltd.** specializing i
 <div align="center">
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=rajaramsahoo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Rajaram Sahoo's GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajaramsahoo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" height="175" />
+  <img src="https://github-stats-extended.vercel.app/api?username=rajaramsahoo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Rajaram Sahoo's GitHub Stats" height="175" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rajaramsahoo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" height="175" />
 </p>
 
 <p>
@@ -115,7 +115,7 @@ I'm a **Full-Stack Developer** at **HTSM Technologies Pvt. Ltd.** specializing i
 
 <p>
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=rajaramsahoo&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+    <img src="https://github-profile-trophy-unserori.vercel.app/?username=rajaramsahoo&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
   </a>
 </p>
 
